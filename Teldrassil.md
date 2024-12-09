@@ -3,4 +3,10 @@
 
 
 
-### Dangers
+### Dangerous Quests
+
+
+### The long road to Elwynn Forest
+Many night elves tried to get their foot into the lush forest of Elwynn, but few succeeded... Hopefully the following guide will help you:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/KpNUPkP987Q/0.jpg)](https://www.youtube.com/watch?v=KpNUPkP987Q)
