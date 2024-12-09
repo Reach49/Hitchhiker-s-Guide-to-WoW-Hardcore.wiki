@@ -1,1 +1,1 @@
-Hearthstone to [Home](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki)
+![](https://static.wikia.nocookie.net/wowpedia/images/9/9a/Achievement_guildperk_hastyhearth.png/revision/latest/scale-to-width-down/16?cb=20100703174414) Hearthstone to [Home](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki)
