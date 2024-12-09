@@ -13,7 +13,7 @@
 ### Kalimdor
 [![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)1-10 Elwynn Forest](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Elwynn-Forest)
 
-[![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)1-10 Dun Morogh](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Dun-Morohh)
+[![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)1-10 Dun Morogh](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Dun-Morogh)
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/c/c4/Horde_15.png/revision/latest?cb=20201010153315)1-10 Tirisfal](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Tirisfal)
 
