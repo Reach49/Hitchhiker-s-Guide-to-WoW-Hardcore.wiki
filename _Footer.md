@@ -1,1 +1,1 @@
-Hearthstone to Home
+Hearthstone to [Home](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki)
