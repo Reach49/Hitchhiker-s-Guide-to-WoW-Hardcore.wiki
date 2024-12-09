@@ -1,14 +1,8 @@
-### Patrols
+### Dangers
+
+> Test
+
 
 ***
-
-### Locations
-
-***
-
-### Quests
-
-***
-
 
 ### Rare Spawns
