@@ -1,4 +1,5 @@
 ### Eastern Kingdoms
+
 [![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)1-10 Teldrasil](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Teldrassil)
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/c/c4/Horde_15.png/revision/latest?cb=20201010153315)1-10 Durotar](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Durotar)
