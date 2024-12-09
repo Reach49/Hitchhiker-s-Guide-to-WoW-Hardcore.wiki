@@ -1,1 +1,1 @@
- Return to home page
+Hearthstone to Home
