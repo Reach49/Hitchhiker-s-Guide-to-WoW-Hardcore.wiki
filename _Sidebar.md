@@ -5,12 +5,20 @@
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/c/c4/Horde_15.png/revision/latest?cb=20201010153315)1-10 Mulgore](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Mulgore)
 
+[![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)10-20 Darkshore](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Darkshore)
+
+[![](https://static.wikia.nocookie.net/wowpedia/images/c/c4/Horde_15.png/revision/latest?cb=20201010153315)10-20 The Barrens](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/The-Barrens)
+
 ### Kalimdor
 [![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)1-10 Elwynn Forest](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Elwynn-Forest)
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)1-10 Dun Morogh](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Dun-Morohh)
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/c/c4/Horde_15.png/revision/latest?cb=20201010153315)1-10 Tirisfal](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Tirisfal)
+
+[![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)10-20 Westfall](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Westfall)
+
+[![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)10-20 Redridge](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Redridge)
 
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/c/c4/Horde_15.png/revision/latest?cb=20201010153315)10-20 Silverpine Forest](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Silverpine-Forest)
