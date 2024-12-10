@@ -2,4 +2,14 @@
 
 **Stichtes**
 
-![Stitches](https://github.com/user-attachments/assets/bd935798-fbb7-4979-83fb-7119909206e4)
+![Stitches](https://github.com/user-attachments/assets/d40ebf63-9d23-4ed1-8d21-8218473deb70)
+
+Lvl 35 Elite Stitches
+
+***
+
+**Mor'Ladim**
+
+![Mor'Ladim](https://github.com/user-attachments/assets/4a08e96a-3317-4a4d-a26b-57525a38b445)
+
+Lvl 35 Elite Mor'Ladim
