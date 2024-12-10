@@ -10,7 +10,7 @@
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/c/c4/Horde_15.png/revision/latest?cb=20201010153315)10-25 The Barrens](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/The-Barrens)
 
-[![]20-30 Ashenvale](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Ashenvale)
+[20-30 Ashenvale](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Ashenvale)
 
 
 ### Kalimdor
