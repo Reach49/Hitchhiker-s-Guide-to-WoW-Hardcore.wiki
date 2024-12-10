@@ -1,1 +1,9 @@
 ![Barrens](https://github.com/user-attachments/assets/783bdd1b-bfae-454d-aa7f-0d34d0c1a87d)
+
+
+**![](https://static.wikia.nocookie.net/wowpedia/images/e/ed/Spell_nature_stranglevines.png/revision/latest/scale-to-width-down/16?cb=20060923185213)Witchwing Harpy**
+
+
+![Witchwing Harpy](https://github.com/user-attachments/assets/fd165cf2-27ab-4db7-b355-8678b12e9822)
+
+Watch out for their Enveloping Winds, as they will root you.
