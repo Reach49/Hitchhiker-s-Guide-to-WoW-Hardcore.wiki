@@ -24,9 +24,12 @@
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)10-20 Redridge](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Redridge)
 
-[![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)10-20 Darkwood](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Darkwood)
+[![](https://static.wikia.nocookie.net/wowpedia/images/2/21/Alliance_15.png/revision/latest?cb=20110509070714)10-30 Darkwood](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Darkwood)
 
 [![](https://static.wikia.nocookie.net/wowpedia/images/c/c4/Horde_15.png/revision/latest?cb=20201010153315)10-20 Silverpine Forest](https://github.com/Reach49/Hitchhiker-s-Guide-to-WoW-Hardcore/wiki/Silverpine-Forest)
+
+
+
 
 
 ### Dungeons
